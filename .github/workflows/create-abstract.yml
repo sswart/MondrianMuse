@@ -55,9 +55,11 @@ jobs:
         pip install -r requirements.txt
     # TODO: Replace with OIDC
     - name: Azure login
-      uses: azure/login@v1
+      uses: azure/login@v2
       with:
-        creds: ${{ secrets.MONDRIANMUSE_AZURE_CREDENTIALS }}
+        client-id: ${{ vars.AZURE_CLIENT_ID }}
+        tenant-id: ${{ vars.AZURE_TENANT_ID }}
+        subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
     # Escape double quotes in the issue body and set it as an environment variable
     - name: ⛓️‍💥 Escape double quotes
       run: |

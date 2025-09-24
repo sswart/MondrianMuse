@@ -1,0 +1,3 @@
+In this session, you will learn how to implement the A2A protocol to enhance the collaboration capabilities of your AI agents. We'll demonstrate how to make agents discoverable to one another and allow them to autonomously determine solutions to problems, simplifying your specifications and enhancing their effectiveness.
+
+This talk is perfect for anyone using or eager to explore AI agents. Expect practical insights that will enable you to leverage the full potential of your agents and automate their interactions for better results.

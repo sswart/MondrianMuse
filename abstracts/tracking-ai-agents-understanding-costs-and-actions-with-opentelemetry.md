@@ -1,0 +1,3 @@
+In this session, you will learn how to implement OpenTelemetry to monitor the activities of your AI agents, track the tools they interact with, and analyze the costs associated with their usage. We'll cover practical strategies for gaining clarity on your AI operations to ensure they are delivering real value and efficiency.
+
+This talk is aimed at anyone working with LLMs and AI agents. Expect hands-on insights that will enable you to effectively manage your AI expenditures and assess the utility of your AI systems.

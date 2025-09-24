@@ -44,74 +44,69 @@ Developers
 
 ### 2. What do you think you'll learn from this talk?
 
-How do I select the right LLM? 
-How do I start programming with an LLM?
-How can I monitor my production LLM interactions?
+How to train your own image classification model, and start using it
 
 ### 3. What's something you'll be able to accomplish with the information gained from this talk?
 
-Go home and start using Prompty to develop ANYTHING
+Start solving real world business problems with image classification 
 
 ### 4. What is the two-sentence summary of the talk?
 	
-Learn how to start developing LLM-powered applications in your IDE. Leave the safety of the portal and build it yourself!
+Learn how to train and use a custom image classification model to recognize and classify images.
 
 Output:
 {
-  "title": "Code-First LLMOps With Azure AI & Prompty",
-  "abstract": "In this session, you will learn how to select the right LLM for your needs, start programming with an LLM, and monitor your production LLM interactions. We'll explore the entire LLMOps journey, from selecting the right model to writing your first prompt, developing locally, and deploying to production using Azure OpenAI, Prompt Flow/Semantic Kernel, and Microsoft's new Prompty extension.\n\nThis session is ideal for developers interested in LLMs. Expect many practical demos and leave with the knowledge to start using Prompty to develop anything!"
+  "title": "Classify the world with Azure AI Vision",
+  "abstract": "In this session, you will learn how to train your own image classification model and apply it to practical scenarios. We'll cover the entire workflow, from preparing your data and training the model to deploying it and running predictions.\n\nThis talk is ideal for developers interested in computer vision. Expect hands-on examples and leave ready to start solving real-world business problems with custom image classification models."
 }
 ```
 
 ```
-Input:
-### 1. Who do you think this talk is for?
+Input: 
+### 1. Who do you think this talk is for? 
 
-Mostly developers, or others interested in automation
+Developers 
 
-### 2. What do you think you'll learn from this talk?
+### 2. What do you think you'll learn from this talk? 
 
-How to use GitHub automation for content generation
-The role of humans in reviewing GenAI output
+Ways to prepare a legacy codebase to migrate to the new world 
 
-How to chain different forms of GenAI to create unique content
-### 3. What's something you'll be able to accomplish with the information gained from this talk?
+### 3. What's something you'll be able to accomplish with the information gained from this talk? 
 
-Use GitHub actions to automatically create PRs
-Use Azure AI services from a pipeline
+Start migrating your apps or making your legacy apps more future ready without having to do a real full risky migration by introducing simple patterns and packages from Microsoft 
 
-### 4. What is the two-sentence summary of the talk?
+### 4. What is the two-sentence summary of the talk? 
 
-Learn how to use GitHub actions to automate more than continuous integration or deployment. Leverage the GitHub's powerful platform the generate new and exciting content with Azure AI Services, while maintaining responsibility as a human.
+Learn how to quietly start preparing your legacy applications for the new world by adopting .net Core patterns in your .net framework application. 
 
 Output:
 {
-  "title": "Automating Content Generation with GitHub Actions & Azure AI",
-  "abstract": "In this session, you will learn how to harness the power of GitHub automation for content generation, leveraging GitHub Actions and Azure AI Services. Discover the role of human review and oversight in reviewing GenAI output and how to chain different forms of GenAI to create unique content. We'll explore a practical example of creating self-guided meditations using GPT-4, Azure AI Speech, and DALL-E 3.\n\nThis session is ideal for developers and anyone interested in automation. Expect many practical demos, including using GitHub Actions to automatically create PRs and integrating Azure AI services into your pipeline."
+  "title": ".NET Framework Today, .NET Core Tomorrow: Preparing Legacy Apps for the Future",
+  "abstract": "In this session, you will learn how to prepare your legacy .NET Framework applications for the modern .NET world without committing to a risky full migration. We'll look at practical patterns and Microsoft-supported packages you can introduce today to make your applications more future ready, maintainable, and easier to migrate when the time is right.\n\nThis talk is ideal for developers maintaining legacy systems. Expect real examples and leave with a clear path to quietly modernize your applications one step at a time."
 }
 
 ```
 Input:
 ### 1. Who do you think this talk is for?
 
-This talk is for anyone interested in generative AI and how we work with it.
+This talk is for anyone who wants to measure and gain more real value from their applications
 
 ### 2. What do you think you'll learn from this talk?
 
-In this talk you will learn what automation bias is. You'll learn that it's important to be aware of this flaw that most humans share, as it can cause mistakes at work, impacting many people. You'll learn how to increase your awareness, and some tricks to reduce your bias. I'll also teach how you can reduce the bias by including more automation. You'll learn that this bias occurs when generating text, images, as well as code. You'll see examples in a live demo too.
+In this talk you will learn how to use logging and metrics to figure out if the code you just made is actually being used, if you can make your application more lightweight by deleting code and if your users are using your application in the way that you had envisioned.
 
 ### 3. What's something you'll be able to accomplish with the information gained from this talk?
 
-You'll become more aware of your bias and change your relationship with genai as a result.
+You will get a better feeling of how your users are using your application, and will be able to make more informed decisions on which features are important.
 
 ### 4. What is the two-sentence summary of the talk?
-	
-The real danger with generative AI is automation bias, a form of cognitive bias that most modern humans suffer from. In this talk we'll explore why and how we're so ready to accept machine-generated content, and how we can arm ourselves against it.
+
+Learn how you can use telemetry beyond standard logging and metrics to gain real insights into which parts of your application are really important for your end users.
 
 Output:
 {
-  "title": "Toxic Trust: The Psychology of Automation Bias in Generative AI",
-  "abstract": "In this session, explore the hidden dangers of automation bias in the realm of generative AI—a cognitive trap where we too readily trust machine-generated content. We'll examine the psychological aspects of this bias, its impact on text, images, and code, and provide actionable strategies for increasing your awareness and reducing your bias. Expect a live demo showcasing practical examples and innovative approaches to transform your interaction with generative AI.\n\nThis talk is ideal for anyone interested in generative AI and how we work with it. Come prepared to challenge your assumptions and change your relationship with AI."
+  "title": "Beyond Logs: Using Telemetry to Understand Real User Value",
+  "abstract": "In this session, you will learn how to use logging and metrics to uncover whether your code is actually being used, identify opportunities to streamline your application, and see if users are interacting with it as intended. We'll explore practical techniques for collecting and interpreting telemetry to make data-driven decisions about your features.\n\nThis talk is ideal for anyone who wants to measure and gain more value from their applications. Expect actionable insights that will help you understand your users better and prioritize the features that truly matter."
 }
 ```
 ## What to avoid

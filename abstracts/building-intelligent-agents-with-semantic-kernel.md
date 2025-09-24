@@ -1,0 +1,3 @@
+In this session, you will learn how to set up an AI agent using Semantic Kernel that goes beyond simple chatbot functionality to perform meaningful tasks. We’ll walk through real code examples that demonstrate how to empower your agent to make changes to your filesystem and interact with external tools on your behalf.
+
+This talk is perfect for developers looking to create autonomous agents that deliver real value within their organizations. Expect practical insights and leave with the knowledge to build your own intelligent agents capable of managing and optimizing internal systems.

@@ -1,0 +1,3 @@
+In this session, you will learn what AI agents are, how they operate behind the scenes, and how to leverage existing frameworks to streamline your agent development process. We'll cover the core concepts of AI agents and provide practical examples to help you identify opportunities for creating agents that deliver real value in your organization.
+
+This talk is perfect for software developers looking to get started with AI and agents. Expect to leave with the knowledge and tools needed to build your own intelligent solutions and enhance your projects.
